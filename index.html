@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#173c2b" />
+    <meta name="description" content="Egg Farm Ledger helps egg farms record deliveries, returns, payments, and customer balances." />
+    <title>Egg Farm Ledger — Clear records for every delivery</title>
+    <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/site.css" />
+    <script src="assets/site.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html" aria-label="Egg Farm Ledger home">
+          <img src="assets/logo.svg" width="48" height="48" alt="" />
+          <span>Egg Farm <strong>Ledger</strong></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="sr-only">Toggle navigation</span>
+          <span class="menu-lines" aria-hidden="true"></span>
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Main navigation">
+          <a href="#features">Features</a>
+          <a href="#backup">Google Drive</a>
+          <a href="privacy.html">Privacy</a>
+          <a class="nav-cta" href="terms.html">Terms</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> A simpler way to keep farm records</p>
+            <h1>Every delivery.<br /><span>Every detail.</span><br />In one clear ledger.</h1>
+            <p class="hero-lede">Egg Farm Ledger helps egg farmers keep track of trays, returns, payments, and what each customer still owes.</p>
+            <div class="hero-actions">
+              <a class="button button-light" href="#features">Explore the app <span aria-hidden="true">↓</span></a>
+              <a class="text-link text-link-light" href="privacy.html">How your data is handled <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="hero-proof"><span class="proof-check" aria-hidden="true">✓</span><span>Works offline. Your records stay on your device.</span></div>
+          </div>
+          <div class="hero-art" aria-label="Illustration of an egg delivery ledger">
+            <div class="sun-orbit"></div>
+            <div class="ledger-card">
+              <div class="ledger-top"><span class="ledger-kicker">TODAY’S LEDGER</span><span class="live-dot">LOCAL</span></div>
+              <div class="ledger-heading">Delivery summary</div>
+              <div class="ledger-date">A clear view of every entry</div>
+              <div class="ledger-row"><span class="row-icon egg-icon">◉</span><span><b>Trays delivered</b><small>Customer entries</small></span><strong>Recorded</strong></div>
+              <div class="ledger-row"><span class="row-icon return-icon">↩</span><span><b>Returns & payments</b><small>Kept with each entry</small></span><strong>Updated</strong></div>
+              <div class="ledger-total"><span>Customer balances</span><b><span class="total-line"></span><span class="total-line short"></span></b></div>
+              <div class="ledger-footer"><span class="mini-mark">✓</span> Your farm records, organized</div>
+            </div>
+            <div class="floating-note"><span class="note-mark">✳</span><span><b>Simple by design</b><small>Made for daily farm work</small></span></div>
+            <div class="art-leaf leaf-one"></div><div class="art-leaf leaf-two"></div>
+          </div>
+        </div>
+        <div class="hero-bottom container"><span>BUILT FOR THE RHYTHM OF YOUR FARM</span><span class="hero-bottom-line"></span><span>RECORD · REVIEW · BACK UP</span></div>
+      </section>
+
+      <section class="intro section-pad" id="features">
+        <div class="container intro-grid">
+          <div><p class="eyebrow eyebrow-green">THE DAILY LEDGER, MADE CLEAR</p><h2>Spend less time piecing together the numbers.</h2></div>
+          <p class="section-lede">Keep customer activity and balances together in a focused mobile app. Record what went out, what came back, and what was paid, then review the history whenever you need it.</p>
+        </div>
+        <div class="container feature-grid">
+          <article class="feature-card"><span class="feature-icon icon-delivery" aria-hidden="true">↗</span><p class="feature-number">01 / RECORD</p><h3>Log each delivery</h3><p>Save the customer, date, trays, egg count, rate, returns, payment, and an optional note in one entry.</p></article>
+          <article class="feature-card"><span class="feature-icon icon-balance" aria-hidden="true">≋</span><p class="feature-number">02 / REVIEW</p><h3>See balances at a glance</h3><p>Review entry history and customer totals, with bills calculated from the details recorded in the ledger.</p></article>
+          <article class="feature-card"><span class="feature-icon icon-offline" aria-hidden="true">⌁</span><p class="feature-number">03 / WORK OFFLINE</p><h3>Keep records on-device</h3><p>The ledger stores its records locally on the device, so the core record-keeping flow works without internet.</p></article>
+        </div>
+      </section>
+
+      <section class="backup-section section-pad" id="backup">
+        <div class="container backup-grid">
+          <div class="backup-copy"><p class="eyebrow eyebrow-gold">AN EXTRA COPY, WHEN YOU WANT IT</p><h2>Your records stay yours.<br /><span>Back them up to Drive.</span></h2><p>Connect a Google account when you choose to use backup. Egg Farm Ledger can save a file named <code>egg-farm-backup.json</code> to that account’s Google Drive, then restore the file later.</p><p>Drive backup is optional. It creates an extra copy; it does not replace the records stored on your device. A restore imports the backup into the app’s local ledger.</p><a class="text-link text-link-dark" href="privacy.html">Read the privacy policy <span aria-hidden="true">→</span></a></div>
+          <div class="backup-visual" aria-label="Backup file saved in Google Drive">
+            <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+            <div class="file-tile"><div class="file-fold"></div><span class="file-symbol">{ }</span><strong>egg-farm-<br />backup.json</strong><small>YOUR DRIVE</small></div>
+            <div class="sync-ring"><span>↗</span></div>
+            <div class="backup-caption"><span class="caption-check">✓</span><span><b>Backup when you choose</b><small>Your Google account · your copy</small></span></div>
+            <div class="backup-stars">✳ <span>✦</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing section-pad"><div class="container closing-inner"><img src="assets/logo.svg" width="56" height="56" alt="" /><p class="eyebrow eyebrow-green">A GOOD DAY STARTS WITH A CLEAR RECORD</p><h2>Keep the work moving.<br /><span>Keep the numbers clear.</span></h2><p>Egg Farm Ledger: practical record keeping for egg deliveries, returns, and payments.</p><a class="button button-green" href="privacy.html">Explore privacy & data use <span aria-hidden="true">→</span></a></div></section>
+    </main>
+
+    <footer class="site-footer"><div class="container footer-main"><a class="brand brand-footer" href="index.html"><img src="assets/logo.svg" width="42" height="42" alt="" /><span>Egg Farm <strong>Ledger</strong></span></a><p>Clear records for the work you do every day.</p><nav class="footer-links" aria-label="Footer navigation"><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="mailto:REPLACE_WITH_SUPPORT_EMAIL">Contact</a></nav></div><div class="container footer-bottom"><span>© <span id="year">2026</span> Egg Farm Ledger</span><span class="contact-placeholder">Contact: REPLACE_WITH_SUPPORT_EMAIL</span></div></footer>
+  </body>
+</html>
